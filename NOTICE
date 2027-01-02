@@ -1,0 +1,16 @@
+NOTICE — Atribuição de Código de Terceiros
+
+A licença GNU General Public License v3.0 (LICENSE) contida neste repositório
+aplica-se exclusivamente às extensões, modificações originais (Módulo de
+Segregação Socioeconômica) e scripts auxiliares (Python/Shell) desenvolvidos
+por Renan Procópio Duarte no âmbito da dissertação de mestrado no PPGIHD/UFRRJ.
+
+Os seguintes componentes de terceiros presentes ou referenciados neste
+repositório permanecem sob seus respectivos direitos autorais e termos de
+licenciamento originais:
+
+1. Modelo base PeriProject (JBarros): desenvolvido por Joana Barros em sua tese
+   de doutorado (University College London, 2004).
+2. Framework RepastJ (Recursive Porous Agent Simulation Toolkit for Java):
+   copyright de seus respectivos autores/mantenedores (University of Chicago /
+   Argonne National Laboratory), sob sua licença original (BSD).
